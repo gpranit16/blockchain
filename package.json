@@ -1,0 +1,28 @@
+{
+  "name": "carbon-credit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "hardhat:compile": "npx hardhat compile",
+    "hardhat:deploy:sepolia": "npx hardhat run scripts/deploy.ts --network sepolia",
+    "hardhat:deploy:marketplace:sepolia": "npx hardhat run scripts/deploy-marketplace.ts --network sepolia",
+    "hardhat:interact:sepolia": "npx hardhat run scripts/interact.ts --network sepolia",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "backend:dev": "npm --prefix backend run dev",
+    "backend:build": "npm --prefix backend run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.7",
+    "@types/node": "^22.19.17",
+    "dotenv": "^17.4.0",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.3.0",
+    "typescript": "~5.8.0"
+  },
+  "type": "module"
+}
